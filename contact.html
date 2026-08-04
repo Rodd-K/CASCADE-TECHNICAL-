@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact — Cascade Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav id="mainNav">
+  <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies</a>
+  <ul class="nav-links">
+    <li><a href="tech-hub.html">tech hub</a></li><li><a href="learning.html">learning</a></li>
+    <li><a href="forum.html">forum</a></li><li><a href="events.html">events</a></li>
+    <li><a href="projects.html">projects</a></li><li><a href="about.html">about</a></li>
+    <li><a href="contact.html" class="active">contact</a></li>
+  </ul>
+  <div class="nav-right"><button class="theme-toggle" id="themeToggle">◐</button>
+    <a href="login.html" class="btn btn-ghost btn-sm">Log in</a><a href="login.html" class="btn btn-primary btn-sm">Join</a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button></div>
+</nav></header>
+
+<div class="page-head wrap">
+  <span class="eyebrow">$ contact --init</span>
+  <h1>Get in touch</h1>
+  <p class="sub">Questions, partnership ideas, or moderation issues — reach out below.</p>
+</div>
+
+<section style="padding-top:34px;">
+  <div class="wrap grid-2">
+    <div>
+      <div class="card" style="margin-bottom:20px;">
+        <h3 style="margin-bottom:14px;">Details</h3>
+        <div class="field"><label>Email</label><div style="font-size:14.5px; font-weight:600;">hello@cascadetechnologies.io</div></div>
+        <div class="field"><label>Office</label><div style="font-size:14.5px; font-weight:600;">Upper Hill, Nairobi, Kenya</div></div>
+        <div class="field" style="margin-bottom:0;"><label>Elsewhere</label><div style="display:flex; gap:10px; margin-top:6px;"><a href="#" class="tag">GitHub</a><a href="#" class="tag">X</a><a href="#" class="tag">LinkedIn</a><a href="#" class="tag">Discord</a></div></div>
+      </div>
+      <div class="card">
+        <h3 style="margin-bottom:14px;">FAQ</h3>
+        <div style="margin-bottom:14px;"><div style="font-weight:600; font-size:14px; margin-bottom:4px;">Is joining the forum free?</div><div class="sub" style="font-size:13.5px;">Yes — creating an account and participating is free for everyone.</div></div>
+        <div style="margin-bottom:14px;"><div style="font-weight:600; font-size:14px; margin-bottom:4px;">How do I get "verified" status?</div><div class="sub" style="font-size:13.5px;">Verified badges are given to members who confirm their professional identity, so their downloads and resources carry extra trust.</div></div>
+        <div><div style="font-weight:600; font-size:14px; margin-bottom:4px;">Can my company sponsor an event?</div><div class="sub" style="font-size:13.5px;">Yes — reach out via the form and our team will follow up.</div></div>
+      </div>
+    </div>
+
+    <form class="panel" onsubmit="return false;">
+      <div class="field"><label for="name">Name</label><input type="text" id="name" required></div>
+      <div class="field"><label for="email">Email</label><input type="email" id="email" required></div>
+      <div class="field"><label for="topic">Topic</label>
+        <select id="topic"><option>General inquiry</option><option>Partnership</option><option>Moderation report</option><option>Bug report</option></select>
+      </div>
+      <div class="field"><label for="msg">Message</label><textarea id="msg" required></textarea></div>
+      <button class="btn btn-primary" style="width:100%; justify-content:center;">Send message</button>
+    </form>
+  </div>
+</section>
+
+<footer><div class="wrap footer-row"><span class="footer-note">© 2026 Cascade Technologies</span><span class="footer-note">built in Nairobi</span></div></footer>
+<script src="js/app.js"></script>
+</body></html>

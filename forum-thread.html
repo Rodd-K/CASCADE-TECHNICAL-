@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Securing a Node.js API in production — Cascade Forum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav id="mainNav">
+  <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies</a>
+  <ul class="nav-links">
+    <li><a href="tech-hub.html">tech hub</a></li><li><a href="learning.html">learning</a></li>
+    <li><a href="forum.html" class="active">forum</a></li><li><a href="events.html">events</a></li>
+    <li><a href="projects.html">projects</a></li><li><a href="about.html">about</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+  <div class="nav-right"><button class="theme-toggle" id="themeToggle">◐</button>
+    <a href="login.html" class="btn btn-ghost btn-sm">Log in</a><a href="login.html" class="btn btn-primary btn-sm">Join</a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button></div>
+</nav></header>
+
+<div class="page-head wrap" style="padding-bottom:0;">
+  <a href="forum.html" class="footer-note" style="color:var(--cyan);">← back to Software Development</a>
+  <h1 style="margin-top:14px;">Best practices for securing a Node.js API in production?</h1>
+  <div class="thread-tags" style="margin-bottom:24px;"><span class="tag">#nodejs</span><span class="tag">#security</span><span class="tag">#api</span></div>
+</div>
+
+<section style="padding-top:20px;">
+  <div class="wrap forum-layout">
+    <main>
+      <!-- Original post -->
+      <div class="card" style="display:flex; gap:16px;">
+        <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:16px;">▲</button><span class="n" style="font-size:18px;">142</span><span class="label">votes</span><button class="vote-down" style="background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:16px;">▼</button></div>
+        <div style="flex:1;">
+          <p style="margin-bottom:16px; font-size:14.5px;">We're about to ship our first public Node.js API and I want to make sure we're not missing anything obvious on the security side — rate limiting, input validation, auth, headers, all of it. What's your production checklist?</p>
+          <div class="flex-between">
+            <div style="display:flex; align-items:center; gap:10px;">
+              <div class="avatar">AK</div>
+              <div><div style="font-weight:600; font-size:13.5px;">Amina K. <span class="badge-verified badge">verified</span></div><div style="font-size:12px; color:var(--text-dim);">2,340 reputation · posted 2h ago</div></div>
+            </div>
+            <div style="display:flex; gap:8px;"><span class="badge badge-blue">Top Contributor</span><span class="badge badge-amber">100+ answers</span></div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="divider">
+      <h2 style="margin-bottom:16px;">34 replies</h2>
+
+      <!-- Best answer -->
+      <div class="card" style="display:flex; gap:16px; border-color:var(--green); margin-bottom:16px;">
+        <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:16px;">▲</button><span class="n" style="font-size:18px;">89</span><span class="label">votes</span><button class="vote-down" style="background:none;border:none;color:var(--text-dim);cursor:pointer;font-size:16px;">▼</button></div>
+        <div style="flex:1;">
+          <span class="badge badge-green" style="margin-bottom:12px; display:inline-block;">✓ Best answer</span>
+          <p style="margin-bottom:16px; font-size:14.5px;">Start with helmet for headers, express-rate-limit for throttling, and joi or zod for input validation. Put JWT verification in middleware, never trust client-supplied roles, and log auth failures separately so you can alert on brute-force attempts. Rotate secrets via env vars, never commit them.</p>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div class="avatar">DM</div>
+            <div><div style="font-weight:600; font-size:13.5px;">David M. <span class="badge-verified badge">verified</span></div><div style="font-size:12px; color:var(--text-dim);">4,120 reputation · replied 1h ago</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex; gap:16px; margin-bottom:16px;">
+        <div class="thread-votes"><span class="n">23</span><span class="label">votes</span></div>
+        <div style="flex:1;">
+          <p style="margin-bottom:16px; font-size:14.5px;">Adding to @David's answer — also look at CORS config carefully. A lot of teams leave it wide open during dev and forget to lock it down before launch.</p>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div class="avatar">FW</div>
+            <div><div style="font-weight:600; font-size:13.5px;">Faith W.</div><div style="font-size:12px; color:var(--text-dim);">890 reputation · replied 40m ago</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card" style="display:flex; gap:16px;">
+        <div class="thread-votes"><span class="n">8</span><span class="label">votes</span></div>
+        <div style="flex:1;">
+          <p style="margin-bottom:16px; font-size:14.5px;">Would also recommend running `npm audit` in CI so dependency vulnerabilities can't slip into production unnoticed.</p>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <div class="avatar">JN</div>
+            <div><div style="font-weight:600; font-size:13.5px;">James N.</div><div style="font-size:12px; color:var(--text-dim);">312 reputation · replied 12m ago</div></div>
+          </div>
+        </div>
+      </div>
+
+      <hr class="divider">
+      <form class="panel" id="new" onsubmit="return false;">
+        <h3 style="margin-bottom:14px;">Post a reply</h3>
+        <div style="display:flex; gap:6px; margin-bottom:10px;">
+          <button type="button" class="btn btn-ghost btn-sm">B</button>
+          <button type="button" class="btn btn-ghost btn-sm"><i>i</i></button>
+          <button type="button" class="btn btn-ghost btn-sm">{ }</button>
+          <button type="button" class="btn btn-ghost btn-sm">🔗</button>
+          <button type="button" class="btn btn-ghost btn-sm">@</button>
+        </div>
+        <div class="field"><textarea placeholder="Write your reply... use @ to mention someone"></textarea></div>
+        <button class="btn btn-primary">Post reply</button>
+      </form>
+    </main>
+
+    <aside>
+      <div class="card sidebar-card">
+        <h3 style="margin-bottom:12px;">About this category</h3>
+        <p class="sub" style="font-size:13px; margin-bottom:14px;">Software Development · 842 threads</p>
+        <h3 style="margin-bottom:10px; font-size:14px;">Related threads</h3>
+        <ul style="list-style:none; display:flex; flex-direction:column; gap:10px;">
+          <li><a href="forum-thread.html" style="font-size:13px; color:var(--text-secondary);">Is FastAPI worth the switch from Django?</a></li>
+          <li><a href="forum-thread.html" style="font-size:13px; color:var(--text-secondary);">How do you handle secrets in CI/CD?</a></li>
+          <li><a href="forum-thread.html" style="font-size:13px; color:var(--text-secondary);">Rate limiting strategies compared</a></li>
+        </ul>
+      </div>
+    </aside>
+  </div>
+</section>
+
+<footer><div class="wrap footer-row"><span class="footer-note">© 2026 Cascade Technologies</span><span class="footer-note">built in Nairobi</span></div></footer>
+<script src="js/app.js"></script>
+</body></html>

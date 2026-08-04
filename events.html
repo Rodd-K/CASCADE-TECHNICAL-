@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Events — Cascade Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav id="mainNav">
+  <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies</a>
+  <ul class="nav-links">
+    <li><a href="tech-hub.html">tech hub</a></li><li><a href="learning.html">learning</a></li>
+    <li><a href="forum.html">forum</a></li><li><a href="events.html" class="active">events</a></li>
+    <li><a href="projects.html">projects</a></li><li><a href="about.html">about</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+  <div class="nav-right"><button class="theme-toggle" id="themeToggle">◐</button>
+    <a href="login.html" class="btn btn-ghost btn-sm">Log in</a><a href="login.html" class="btn btn-primary btn-sm">Join</a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button></div>
+</nav></header>
+
+<div class="page-head wrap">
+  <span class="eyebrow">$ events --calendar</span>
+  <h1>Events</h1>
+  <p class="sub">Hackathons, workshops, conferences, and meetups from the Cascade community.</p>
+</div>
+
+<section style="padding-top:34px;">
+  <div class="wrap">
+    <div class="card" style="display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:16px; margin-bottom:30px;">
+      <div>
+        <span class="badge badge-green">Hackathon · Featured</span>
+        <h2 style="margin:12px 0 6px;">Cascade Build Weekend</h2>
+        <p class="sub">Aug 22–23, 2026 · Nairobi (Upper Hill) · 48-hour build sprint, cash prizes for top 3 teams</p>
+      </div>
+      <div style="text-align:right;">
+        <div class="countdown" id="countdown">calculating...</div>
+        <a href="#" class="btn btn-primary" style="margin-top:10px;">Register</a>
+      </div>
+    </div>
+
+    <div class="pill-nav">
+      <a href="#" class="active">All</a><a href="#">Hackathons</a><a href="#">Workshops</a><a href="#">Conferences</a><a href="#">Meetups</a>
+    </div>
+
+    <div class="grid-3">
+      <div class="card"><span class="badge badge-cyan">Workshop</span><h3 style="margin:14px 0 6px;">Intro to Threat Modeling</h3><p class="sub" style="font-size:13.5px;">Sep 4 · Online · Free</p><a href="#" class="btn btn-ghost btn-sm" style="margin-top:14px;">Register</a></div>
+      <div class="card"><span class="badge badge-blue">Meetup</span><h3 style="margin:14px 0 6px;">Cloud & DevOps Nairobi</h3><p class="sub" style="font-size:13.5px;">Sep 12 · Nairobi · Free</p><a href="#" class="btn btn-ghost btn-sm" style="margin-top:14px;">Register</a></div>
+      <div class="card"><span class="badge badge-amber">Conference</span><h3 style="margin:14px 0 6px;">Cascade Connect 2026</h3><p class="sub" style="font-size:13.5px;">Oct 3–4 · Nairobi · Paid</p><a href="#" class="btn btn-ghost btn-sm" style="margin-top:14px;">Register</a></div>
+      <div class="card"><span class="badge badge-green">Hackathon</span><h3 style="margin:14px 0 6px;">FinTech for Good Hackathon</h3><p class="sub" style="font-size:13.5px;">Oct 18–19 · Nairobi · Free</p><a href="#" class="btn btn-ghost btn-sm" style="margin-top:14px;">Register</a></div>
+      <div class="card"><span class="badge badge-cyan">Workshop</span><h3 style="margin:14px 0 6px;">Prompt Engineering in Practice</h3><p class="sub" style="font-size:13.5px;">Oct 25 · Online · Free</p><a href="#" class="btn btn-ghost btn-sm" style="margin-top:14px;">Register</a></div>
+      <div class="card"><span class="badge badge-blue">Meetup</span><h3 style="margin:14px 0 6px;">Women in Tech Nairobi</h3><p class="sub" style="font-size:13.5px;">Nov 6 · Nairobi · Free</p><a href="#" class="btn btn-ghost btn-sm" style="margin-top:14px;">Register</a></div>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap footer-row"><span class="footer-note">© 2026 Cascade Technologies</span><span class="footer-note">built in Nairobi</span></div></footer>
+<script src="js/app.js"></script>
+<script>
+  const target = new Date('2026-08-22T09:00:00');
+  const el = document.getElementById('countdown');
+  function tick() {
+    const diff = target - new Date();
+    if (diff <= 0) { el.textContent = 'happening now'; return; }
+    const d = Math.floor(diff / 86400000);
+    const h = Math.floor((diff % 86400000) / 3600000);
+    const m = Math.floor((diff % 3600000) / 60000);
+    el.textContent = `${d}d ${h}h ${m}m until start`;
+  }
+  tick();
+  setInterval(tick, 60000);
+</script>
+</body></html>

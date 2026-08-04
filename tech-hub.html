@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech Hub — Cascade Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav id="mainNav">
+  <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies</a>
+  <ul class="nav-links">
+    <li><a href="tech-hub.html" class="active">tech hub</a></li><li><a href="learning.html">learning</a></li>
+    <li><a href="forum.html">forum</a></li><li><a href="events.html">events</a></li>
+    <li><a href="projects.html">projects</a></li><li><a href="about.html">about</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+  <div class="nav-right"><button class="theme-toggle" id="themeToggle">◐</button>
+    <a href="login.html" class="btn btn-ghost btn-sm">Log in</a><a href="login.html" class="btn btn-primary btn-sm">Join</a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button></div>
+</nav></header>
+
+<div class="page-head wrap">
+  <span class="eyebrow">$ cascade-hub --search</span>
+  <h1>Tech Hub</h1>
+  <p class="sub">Articles, tutorials, industry insight, and research from the Cascade community and team.</p>
+  <div style="max-width:480px; margin-top:20px;">
+    <input type="text" placeholder="Search articles, tutorials, research..." id="hubSearch">
+  </div>
+</div>
+
+<section style="padding-top:34px;">
+  <div class="wrap">
+    <div class="pill-nav" id="filterPills">
+      <a href="#" class="active" data-f="all">All</a>
+      <a href="#" data-f="Articles">Articles</a>
+      <a href="#" data-f="Tutorials">Tutorials</a>
+      <a href="#" data-f="Research">Research</a>
+      <a href="#" data-f="Whitepapers">Whitepapers</a>
+      <a href="#" data-f="News">News</a>
+    </div>
+
+    <div class="grid-3" id="hubGrid">
+      <div class="card hub-item" data-cat="Articles"><span class="tag">Article</span><h3 style="margin:14px 0 8px;">Fine-tuning small models on consumer GPUs</h3><p class="sub" style="font-size:13.5px;">A practical walkthrough for teams without a GPU cluster.</p><div class="thread-meta" style="margin-top:14px;"><span>Amina K.</span><span>·</span><span>6 min read</span></div></div>
+      <div class="card hub-item" data-cat="Tutorials"><span class="tag">Tutorial</span><h3 style="margin:14px 0 8px;">Building a rate-limited REST API with Express</h3><p class="sub" style="font-size:13.5px;">Step-by-step, with code you can drop into production.</p><div class="thread-meta" style="margin-top:14px;"><span>David M.</span><span>·</span><span>12 min read</span></div></div>
+      <div class="card hub-item" data-cat="Research"><span class="tag">Research</span><h3 style="margin:14px 0 8px;">Mobile money fraud patterns: a 2026 dataset study</h3><p class="sub" style="font-size:13.5px;">Published findings from anonymized transaction data.</p><div class="thread-meta" style="margin-top:14px;"><span>Cascade Research</span><span>·</span><span>18 min read</span></div></div>
+      <div class="card hub-item" data-cat="Whitepapers"><span class="tag">Whitepaper</span><h3 style="margin:14px 0 8px;">Offline-first architecture for low-connectivity regions</h3><p class="sub" style="font-size:13.5px;">Design patterns for apps that can't assume a network.</p><div class="thread-meta" style="margin-top:14px;"><span>Cascade Team</span><span>·</span><span>PDF · 24 pages</span></div></div>
+      <div class="card hub-item" data-cat="Articles"><span class="tag">Article</span><h3 style="margin:14px 0 8px;">Choosing a cloud region when your users are in East Africa</h3><p class="sub" style="font-size:13.5px;">Latency, cost, and compliance trade-offs compared.</p><div class="thread-meta" style="margin-top:14px;"><span>Faith W.</span><span>·</span><span>8 min read</span></div></div>
+      <div class="card hub-item" data-cat="News"><span class="tag">News</span><h3 style="margin:14px 0 8px;">Cascade member spotlight: forum thread to funded startup</h3><p class="sub" style="font-size:13.5px;">How one discussion became a fintech pilot.</p><div class="thread-meta" style="margin-top:14px;"><span>Cascade Team</span><span>·</span><span>4 min read</span></div></div>
+      <div class="card hub-item" data-cat="Tutorials"><span class="tag">Tutorial</span><h3 style="margin:14px 0 8px;">Setting up threat modeling for a small engineering team</h3><p class="sub" style="font-size:13.5px;">A lightweight process you can run in one afternoon.</p><div class="thread-meta" style="margin-top:14px;"><span>Amina K.</span><span>·</span><span>10 min read</span></div></div>
+      <div class="card hub-item" data-cat="Research"><span class="tag">Research</span><h3 style="margin:14px 0 8px;">Developer productivity across 40 Kenyan startups</h3><p class="sub" style="font-size:13.5px;">Survey results and what they mean for hiring.</p><div class="thread-meta" style="margin-top:14px;"><span>Cascade Research</span><span>·</span><span>15 min read</span></div></div>
+    </div>
+    <p class="empty-state" id="hubEmpty" style="display:none;">No results match that filter or search yet.</p>
+  </div>
+</section>
+
+<footer><div class="wrap footer-row"><span class="footer-note">© 2026 Cascade Technologies</span><span class="footer-note">built in Nairobi</span></div></footer>
+<script src="js/app.js"></script>
+<script>
+  const pills = document.querySelectorAll('#filterPills a');
+  const items = document.querySelectorAll('.hub-item');
+  const search = document.getElementById('hubSearch');
+  const empty = document.getElementById('hubEmpty');
+  let activeFilter = 'all';
+
+  function applyFilters() {
+    const q = search.value.trim().toLowerCase();
+    let visible = 0;
+    items.forEach(it => {
+      const matchesCat = activeFilter === 'all' || it.dataset.cat === activeFilter;
+      const matchesSearch = !q || it.textContent.toLowerCase().includes(q);
+      const show = matchesCat && matchesSearch;
+      it.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    empty.style.display = visible === 0 ? 'block' : 'none';
+  }
+
+  pills.forEach(p => p.addEventListener('click', (e) => {
+    e.preventDefault();
+    pills.forEach(x => x.classList.remove('active'));
+    p.classList.add('active');
+    activeFilter = p.dataset.f;
+    applyFilters();
+  }));
+  search.addEventListener('input', applyFilters);
+</script>
+</body></html>

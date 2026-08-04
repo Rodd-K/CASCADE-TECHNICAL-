@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Forum — Cascade Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav id="mainNav">
+  <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies</a>
+  <ul class="nav-links">
+    <li><a href="tech-hub.html">tech hub</a></li><li><a href="learning.html">learning</a></li>
+    <li><a href="forum.html" class="active">forum</a></li><li><a href="events.html">events</a></li>
+    <li><a href="projects.html">projects</a></li><li><a href="about.html">about</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+  <div class="nav-right"><button class="theme-toggle" id="themeToggle">◐</button>
+    <a href="login.html" class="btn btn-ghost btn-sm">Log in</a><a href="login.html" class="btn btn-primary btn-sm">Join</a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button></div>
+</nav></header>
+
+<div class="page-head wrap">
+  <span class="eyebrow">$ forum --home</span>
+  <div class="flex-between">
+    <div>
+      <h1>Community Forum</h1>
+      <p class="sub">3,860 threads across 10 categories. Ask, answer, and build your reputation.</p>
+    </div>
+    <a href="forum-thread.html#new" class="btn btn-primary">New thread</a>
+  </div>
+  <div style="max-width:480px; margin-top:20px;">
+    <input type="text" placeholder="Search threads, tags, or users...">
+  </div>
+</div>
+
+<section style="padding-top:34px;">
+  <div class="wrap forum-layout">
+    <aside>
+      <div class="card sidebar-card">
+        <h3 style="margin-bottom:14px;">Categories</h3>
+        <ul class="cat-list">
+          <li><a href="#" class="active">Software Development<span class="cat-count">842</span></a></li>
+          <li><a href="#">Artificial Intelligence<span class="cat-count">611</span></a></li>
+          <li><a href="#">Cybersecurity<span class="cat-count">534</span></a></li>
+          <li><a href="#">Cloud Computing<span class="cat-count">402</span></a></li>
+          <li><a href="#">Data Science<span class="cat-count">388</span></a></li>
+          <li><a href="#">Mobile Development<span class="cat-count">301</span></a></li>
+          <li><a href="#">Startups & Entrepreneurship<span class="cat-count">276</span></a></li>
+          <li><a href="#">Career Development<span class="cat-count">265</span></a></li>
+          <li><a href="#">Research & Innovation<span class="cat-count">198</span></a></li>
+          <li><a href="#">General Technology<span class="cat-count">243</span></a></li>
+        </ul>
+      </div>
+      <div class="card sidebar-card" style="margin-top:20px; position:sticky; top: 360px;">
+        <h3 style="margin-bottom:14px;">Trending tags</h3>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <span class="tag">#nodejs</span><span class="tag">#security</span><span class="tag">#llm</span>
+          <span class="tag">#hiring</span><span class="tag">#flutter</span><span class="tag">#aws</span>
+        </div>
+      </div>
+    </aside>
+
+    <main>
+      <div class="pill-nav">
+        <a href="#" class="active">Latest</a>
+        <a href="#">Trending</a>
+        <a href="#">Unanswered</a>
+        <a href="#">My threads</a>
+      </div>
+
+      <div class="card" style="padding:0;">
+        <div class="thread-row" style="padding:20px 22px;">
+          <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▲</button><span class="n">142</span><span class="label">votes</span><button class="vote-down" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▼</button></div>
+          <div class="thread-main">
+            <a href="forum-thread.html" class="thread-title">Best practices for securing a Node.js API in production? <span class="badge badge-green" style="margin-left:6px;">Best answer</span></a>
+            <div class="thread-meta"><div class="avatar" style="width:22px;height:22px;font-size:10px;">AK</div><span>Amina K.</span><span class="badge-verified badge">verified</span><span>·</span><span>2h ago</span></div>
+            <div class="thread-tags"><span class="tag">#nodejs</span><span class="tag">#security</span><span class="tag">#api</span></div>
+          </div>
+          <div class="thread-stats"><span>34 replies</span><span>1.2k views</span></div>
+        </div>
+        <div class="thread-row" style="padding:20px 22px;">
+          <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▲</button><span class="n">98</span><span class="label">votes</span><button class="vote-down" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▼</button></div>
+          <div class="thread-main">
+            <a href="forum-thread.html" class="thread-title">Is it worth switching from Django to FastAPI for a fintech MVP?</a>
+            <div class="thread-meta"><div class="avatar" style="width:22px;height:22px;font-size:10px;">DM</div><span>David M.</span><span>·</span><span>5h ago</span></div>
+            <div class="thread-tags"><span class="tag">#python</span><span class="tag">#fastapi</span></div>
+          </div>
+          <div class="thread-stats"><span>21 replies</span><span>890 views</span></div>
+        </div>
+        <div class="thread-row" style="padding:20px 22px;">
+          <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▲</button><span class="n">76</span><span class="label">votes</span><button class="vote-down" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▼</button></div>
+          <div class="thread-main">
+            <a href="forum-thread.html" class="thread-title">Anyone hiring junior data scientists in Nairobi right now?</a>
+            <div class="thread-meta"><div class="avatar" style="width:22px;height:22px;font-size:10px;">FW</div><span>Faith W.</span><span>·</span><span>1d ago</span></div>
+            <div class="thread-tags"><span class="tag">#hiring</span><span class="tag">#datascience</span></div>
+          </div>
+          <div class="thread-stats"><span>47 replies</span><span>2.1k views</span></div>
+        </div>
+        <div class="thread-row" style="padding:20px 22px;">
+          <div class="thread-votes"><span class="n">12</span><span class="label">votes</span></div>
+          <div class="thread-main">
+            <a href="forum-thread.html" class="thread-title">Struggling to pick between Flutter and React Native for a client app</a>
+            <div class="thread-meta"><div class="avatar" style="width:22px;height:22px;font-size:10px;">JN</div><span>James N.</span><span>·</span><span>2d ago</span></div>
+            <div class="thread-tags"><span class="tag">#flutter</span><span class="tag">#reactnative</span></div>
+          </div>
+          <div class="thread-stats"><span>9 replies</span><span>410 views</span></div>
+        </div>
+      </div>
+    </main>
+  </div>
+</section>
+
+<footer><div class="wrap footer-row"><span class="footer-note">© 2026 Cascade Technologies</span><span class="footer-note">built in Nairobi</span></div></footer>
+<script src="js/app.js"></script>
+</body></html>

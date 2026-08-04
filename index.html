@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cascade Technologies — Tech Hub & Community</title>
+<meta name="description" content="Cascade Technologies — a tech hub, learning center, and developer community for Kenya and beyond.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+<header>
+  <nav id="mainNav">
+    <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies</a>
+    <ul class="nav-links">
+      <li><a href="tech-hub.html">tech hub</a></li>
+      <li><a href="learning.html">learning</a></li>
+      <li><a href="forum.html">forum</a></li>
+      <li><a href="events.html">events</a></li>
+      <li><a href="projects.html">projects</a></li>
+      <li><a href="about.html">about</a></li>
+      <li><a href="contact.html">contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">◐</button>
+      <a href="login.html" class="btn btn-ghost btn-sm">Log in</a>
+      <a href="login.html" class="btn btn-primary btn-sm">Join</a>
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Open menu">☰</button>
+    </div>
+  </nav>
+</header>
+
+<section style="padding-top:70px; padding-bottom:70px;">
+  <div class="wrap">
+    <div class="eyebrow">$ cascade --init community</div>
+    <h1 style="max-width:720px;">Where developers learn, build, and find each other.</h1>
+    <p class="sub" style="max-width:640px; margin-bottom:26px;">
+      Cascade Technologies is a technology hub for students, professionals, and builders —
+      articles, courses, a live forum, and events, all in one place.
+    </p>
+    <div style="display:flex; gap:14px; flex-wrap:wrap; margin-bottom:40px;">
+      <a href="forum.html" class="btn btn-primary">Join the forum</a>
+      <a href="tech-hub.html" class="btn btn-ghost">Browse the tech hub</a>
+    </div>
+    <div class="grid-4">
+      <div class="stat-card"><div class="stat-value">12,400+</div><div class="stat-label">community members</div></div>
+      <div class="stat-card"><div class="stat-value">3,860</div><div class="stat-label">forum threads</div></div>
+      <div class="stat-card"><div class="stat-value">240+</div><div class="stat-label">tutorials & articles</div></div>
+      <div class="stat-card"><div class="stat-value">38</div><div class="stat-label">events hosted</div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:0;">
+  <div class="wrap">
+    <div class="flex-between section-head" style="margin-bottom:20px;">
+      <div><span class="eyebrow">$ forum --trending</span><h2 style="margin-bottom:0;">Featured discussions</h2></div>
+      <a href="forum.html" class="btn btn-ghost btn-sm">View all →</a>
+    </div>
+    <div class="card" style="padding:0;">
+      <div class="thread-row" style="padding:18px 22px;">
+        <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▲</button><span class="n">142</span><span class="label">votes</span></div>
+        <div class="thread-main">
+          <a href="forum-thread.html" class="thread-title">Best practices for securing a Node.js API in production?</a>
+          <div class="thread-meta"><span class="badge badge-cyan">Cybersecurity</span><span>by Amina K.</span><span>·</span><span>2h ago</span></div>
+        </div>
+        <div class="thread-stats"><span>34 replies</span><span>1.2k views</span></div>
+      </div>
+      <div class="thread-row" style="padding:18px 22px;">
+        <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▲</button><span class="n">98</span><span class="label">votes</span></div>
+        <div class="thread-main">
+          <a href="forum-thread.html" class="thread-title">Is it worth switching from Django to FastAPI for a fintech MVP?</a>
+          <div class="thread-meta"><span class="badge badge-blue">Software Development</span><span>by David M.</span><span>·</span><span>5h ago</span></div>
+        </div>
+        <div class="thread-stats"><span>21 replies</span><span>890 views</span></div>
+      </div>
+      <div class="thread-row" style="padding:18px 22px;">
+        <div class="thread-votes"><button class="vote-up" style="background:none;border:none;color:var(--text-dim);cursor:pointer;">▲</button><span class="n">76</span><span class="label">votes</span></div>
+        <div class="thread-main">
+          <a href="forum-thread.html" class="thread-title">Anyone hiring junior data scientists in Nairobi right now?</a>
+          <div class="thread-meta"><span class="badge badge-amber">Career Development</span><span>by Faith W.</span><span>·</span><span>1d ago</span></div>
+        </div>
+        <div class="thread-stats"><span>47 replies</span><span>2.1k views</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">$ news --latest</span><h2>Latest from the hub</h2></div>
+    <div class="grid-3">
+      <div class="card"><span class="tag">Artificial Intelligence</span><h3 style="margin:14px 0 8px;">Fine-tuning small models on consumer GPUs</h3><p class="sub">A practical walkthrough for teams without a GPU cluster.</p></div>
+      <div class="card"><span class="tag">Cloud Computing</span><h3 style="margin:14px 0 8px;">Choosing a region when your users are in East Africa</h3><p class="sub">Latency, cost, and compliance trade-offs compared.</p></div>
+      <div class="card"><span class="tag">Startups</span><h3 style="margin:14px 0 8px;">Cascade member spotlight: from forum thread to funded startup</h3><p class="sub">How one discussion became a fintech pilot.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">$ events --upcoming</span><h2>Upcoming events</h2></div>
+    <div class="grid-3">
+      <div class="card"><span class="badge badge-green">Hackathon</span><h3 style="margin:14px 0 6px;">Cascade Build Weekend</h3><p class="sub">Aug 22–23 · Nairobi</p></div>
+      <div class="card"><span class="badge badge-cyan">Workshop</span><h3 style="margin:14px 0 6px;">Intro to Threat Modeling</h3><p class="sub">Sep 4 · Online</p></div>
+      <div class="card"><span class="badge badge-blue">Meetup</span><h3 style="margin:14px 0 6px;">Cloud & DevOps Nairobi</h3><p class="sub">Sep 12 · Nairobi</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">// community says</span><h2>Success stories</h2></div>
+    <div class="grid-3">
+      <div class="card"><p style="margin-bottom:16px; font-size:14.5px;">"I found my first dev job through a Cascade forum thread. The community here actually helps."</p><div style="display:flex;align-items:center;gap:10px;"><div class="avatar">FW</div><div><div style="font-weight:600;font-size:13.5px;">Faith W.</div><div style="font-size:12px;color:var(--text-dim);">Junior Developer</div></div></div></div>
+      <div class="card"><p style="margin-bottom:16px; font-size:14.5px;">"The security tutorials here are more practical than most paid courses I've taken."</p><div style="display:flex;align-items:center;gap:10px;"><div class="avatar">DM</div><div><div style="font-weight:600;font-size:13.5px;">David M.</div><div style="font-size:12px;color:var(--text-dim);">Backend Engineer</div></div></div></div>
+      <div class="card"><p style="margin-bottom:16px; font-size:14.5px;">"We ran our hackathon MVP demo at a Cascade meetup and landed our first pilot client."</p><div style="display:flex;align-items:center;gap:10px;"><div class="avatar">AK</div><div><div style="font-weight:600;font-size:13.5px;">Amina K.</div><div style="font-size:12px;color:var(--text-dim);">Founder</div></div></div></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="card" style="padding:34px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px;">
+      <div><h2 style="margin-bottom:6px;">Get the Cascade newsletter</h2><p class="sub">Weekly highlights from the forum, tech hub, and events.</p></div>
+      <form style="display:flex; gap:10px;" onsubmit="return false;">
+        <input type="email" placeholder="you@email.com" style="min-width:220px;">
+        <button class="btn btn-primary">Subscribe</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap footer-row">
+    <span class="footer-note">© 2026 Cascade Technologies</span>
+    <span class="footer-note">built in Nairobi</span>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>

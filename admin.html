@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin — Cascade Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav id="mainNav">
+  <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies <span class="badge badge-amber" style="margin-left:8px;">admin</span></a>
+  <ul class="nav-links"><li><a href="dashboard.html">user view</a></li><li><a href="index.html">site</a></li></ul>
+  <div class="nav-right"><button class="theme-toggle" id="themeToggle">◐</button><div class="avatar" style="width:32px;height:32px;font-size:12px;">RM</div><button class="mobile-toggle" id="mobileToggle">☰</button></div>
+</nav></header>
+
+<div class="page-head wrap">
+  <span class="eyebrow">$ admin --analytics</span>
+  <h1>Admin Dashboard</h1>
+  <p class="sub">Community health, content, and moderation at a glance.</p>
+</div>
+
+<section style="padding-top:34px;">
+  <div class="wrap dash-layout">
+    <aside class="card">
+      <ul class="dash-nav">
+        <li><a href="#" class="active">Overview</a></li>
+        <li><a href="#">Users</a></li>
+        <li><a href="#">Content moderation</a></li>
+        <li><a href="#">Forum categories</a></li>
+        <li><a href="#">Events</a></li>
+        <li><a href="#">Roles & permissions</a></li>
+      </ul>
+    </aside>
+
+    <main>
+      <div class="grid-4" style="margin-bottom:24px;">
+        <div class="stat-card"><div class="stat-value">12,412</div><div class="stat-label">total members</div><div class="stat-delta up">▲ 3.2% this month</div></div>
+        <div class="stat-card"><div class="stat-value">3,860</div><div class="stat-label">forum threads</div><div class="stat-delta up">▲ 128 this week</div></div>
+        <div class="stat-card"><div class="stat-value">14</div><div class="stat-label">flagged posts</div><div class="stat-delta down">▼ 6 vs last week</div></div>
+        <div class="stat-card"><div class="stat-value">38</div><div class="stat-label">events hosted</div><div class="stat-delta up">▲ 2 this month</div></div>
+      </div>
+
+      <div class="card" style="margin-bottom:24px;">
+        <div class="flex-between" style="margin-bottom:16px;"><h3>Content moderation queue</h3><span class="badge badge-amber">14 pending</span></div>
+        <table>
+          <thead><tr><th>Reported item</th><th>Category</th><th>Reason</th><th>Reported by</th><th></th></tr></thead>
+          <tbody>
+            <tr><td>"Get rich fast with this trick..."</td><td>General Technology</td><td>Spam</td><td>2 members</td><td><a href="#" class="btn btn-ghost btn-sm">Review</a></td></tr>
+            <tr><td>Reply on "Best AI models 2026"</td><td>Artificial Intelligence</td><td>Off-topic</td><td>1 member</td><td><a href="#" class="btn btn-ghost btn-sm">Review</a></td></tr>
+            <tr><td>"Free downloads here (link)"</td><td>Cybersecurity</td><td>Suspicious link</td><td>4 members</td><td><a href="#" class="btn btn-ghost btn-sm">Review</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3 style="margin-bottom:14px;">Top categories by activity</h3>
+          <table>
+            <tbody>
+              <tr><td>Software Development</td><td style="text-align:right;">842 threads</td></tr>
+              <tr><td>Artificial Intelligence</td><td style="text-align:right;">611 threads</td></tr>
+              <tr><td>Cybersecurity</td><td style="text-align:right;">534 threads</td></tr>
+              <tr><td>Cloud Computing</td><td style="text-align:right;">402 threads</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="card">
+          <h3 style="margin-bottom:14px;">Recently verified members</h3>
+          <table>
+            <tbody>
+              <tr><td>Amina K.</td><td style="text-align:right;"><span class="badge-verified badge">verified</span></td></tr>
+              <tr><td>David M.</td><td style="text-align:right;"><span class="badge-verified badge">verified</span></td></tr>
+              <tr><td>Grace O.</td><td style="text-align:right;"><a href="#" class="btn btn-ghost btn-sm">Approve</a></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </main>
+  </div>
+</section>
+
+<footer><div class="wrap footer-row"><span class="footer-note">© 2026 Cascade Technologies</span><span class="footer-note">admin view</span></div></footer>
+<script src="js/app.js"></script>
+</body></html>

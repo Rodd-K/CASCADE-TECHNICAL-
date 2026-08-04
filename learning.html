@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Learning Center — Cascade Technologies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header><nav id="mainNav">
+  <a href="index.html" class="logo"><span class="dot">&gt;_</span> cascade<span class="dot">.</span>technologies</a>
+  <ul class="nav-links">
+    <li><a href="tech-hub.html">tech hub</a></li><li><a href="learning.html" class="active">learning</a></li>
+    <li><a href="forum.html">forum</a></li><li><a href="events.html">events</a></li>
+    <li><a href="projects.html">projects</a></li><li><a href="about.html">about</a></li>
+    <li><a href="contact.html">contact</a></li>
+  </ul>
+  <div class="nav-right"><button class="theme-toggle" id="themeToggle">◐</button>
+    <a href="login.html" class="btn btn-ghost btn-sm">Log in</a><a href="login.html" class="btn btn-primary btn-sm">Join</a>
+    <button class="mobile-toggle" id="mobileToggle">☰</button></div>
+</nav></header>
+
+<div class="page-head wrap">
+  <span class="eyebrow">$ learn --paths</span>
+  <h1>Learning Center</h1>
+  <p class="sub">Structured courses and learning paths, built and reviewed by the Cascade community.</p>
+</div>
+
+<section style="padding-top:34px;">
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">$ paths --list</span><h2>Learning paths</h2></div>
+    <div class="grid-3">
+      <div class="card">
+        <span class="badge badge-cyan">Path · 6 courses</span>
+        <h3 style="margin:14px 0 8px;">Backend Development with Node.js</h3>
+        <p class="sub" style="font-size:13.5px; margin-bottom:14px;">From HTTP basics to production-ready APIs with auth and databases.</p>
+        <div style="height:6px; background:var(--bg-elevated); border-radius:4px; overflow:hidden; margin-bottom:8px;"><div style="width:40%; height:100%; background:var(--cyan);"></div></div>
+        <div class="thread-meta">40% complete</div>
+      </div>
+      <div class="card">
+        <span class="badge badge-green">Path · 5 courses</span>
+        <h3 style="margin:14px 0 8px;">Practical Cybersecurity for Developers</h3>
+        <p class="sub" style="font-size:13.5px; margin-bottom:14px;">Threat modeling, secure coding, and incident response basics.</p>
+        <div style="height:6px; background:var(--bg-elevated); border-radius:4px; overflow:hidden; margin-bottom:8px;"><div style="width:0%; height:100%; background:var(--cyan);"></div></div>
+        <div class="thread-meta">Not started</div>
+      </div>
+      <div class="card">
+        <span class="badge badge-amber">Path · 7 courses</span>
+        <h3 style="margin:14px 0 8px;">Data Science Foundations</h3>
+        <p class="sub" style="font-size:13.5px; margin-bottom:14px;">Python, statistics, and your first end-to-end ML project.</p>
+        <div style="height:6px; background:var(--bg-elevated); border-radius:4px; overflow:hidden; margin-bottom:8px;"><div style="width:85%; height:100%; background:var(--cyan);"></div></div>
+        <div class="thread-meta">85% complete</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">$ courses --all</span><h2>Individual courses</h2></div>
+    <div class="grid-4">
+      <div class="card"><span class="tag">Video · 2h 10m</span><h3 style="margin:12px 0 6px;">Intro to Docker for Teams</h3><p class="sub" style="font-size:13px;">Certification available</p></div>
+      <div class="card"><span class="tag">Video · 3h 40m</span><h3 style="margin:12px 0 6px;">Cloud Fundamentals (AWS)</h3><p class="sub" style="font-size:13px;">Certification available</p></div>
+      <div class="card"><span class="tag">Video · 1h 25m</span><h3 style="margin:12px 0 6px;">Git & GitHub in Practice</h3><p class="sub" style="font-size:13px;">Free</p></div>
+      <div class="card"><span class="tag">Video · 4h 05m</span><h3 style="margin:12px 0 6px;">Mobile Development with Flutter</h3><p class="sub" style="font-size:13px;">Certification available</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="section-head"><span class="eyebrow">$ downloads --resources</span><h2>Downloads & resources</h2></div>
+    <div class="card" style="padding:0;">
+      <table>
+        <thead><tr><th>Resource</th><th>Type</th><th>Uploaded by</th><th></th></tr></thead>
+        <tbody>
+          <tr><td>API Security Checklist (PDF)</td><td><span class="badge badge-cyan">Checklist</span></td><td><span class="badge-verified badge" style="display:inline-flex;">Amina K.</span></td><td><a href="#" class="btn btn-ghost btn-sm">Download</a></td></tr>
+          <tr><td>Django Starter Template</td><td><span class="badge badge-blue">Code</span></td><td><span class="badge-verified badge" style="display:inline-flex;">David M.</span></td><td><a href="#" class="btn btn-ghost btn-sm">Download</a></td></tr>
+          <tr><td>Offline-first Architecture Slides</td><td><span class="badge badge-amber">Slides</span></td><td><span class="badge-verified badge" style="display:inline-flex;">Cascade Team</span></td><td><a href="#" class="btn btn-ghost btn-sm">Download</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<footer><div class="wrap footer-row"><span class="footer-note">© 2026 Cascade Technologies</span><span class="footer-note">built in Nairobi</span></div></footer>
+<script src="js/app.js"></script>
+</body></html>
